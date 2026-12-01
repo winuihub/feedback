@@ -1,0 +1,33 @@
+name: Something on the site is broken
+description: A page doesn't load, looks wrong or doesn't work as it should.
+title: "[Bug] "
+labels: ["bug", "triage"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The address of the page with the problem.
+      placeholder: https://winuihub.com/...
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead. Screenshots help.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: For example, Edge on Windows 11, or Safari on iPhone
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Theme
+      options:
+        - Not sure
+        - Light
+        - Dark

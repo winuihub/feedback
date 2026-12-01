@@ -1,0 +1,36 @@
+name: WinUI Icons or AI Skills
+description: Something is wrong or missing in the icon explorer or the AI skills.
+title: "[Developers] "
+labels: ["developers", "triage"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part?
+      options:
+        - WinUI Icons (winuihub.com/icons)
+        - WinUI AI Skills (winuihub.com/skills)
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of feedback?
+      options:
+        - Something is wrong or out of date
+        - Something is missing
+        - A suggestion
+    validations:
+      required: true
+  - type: input
+    id: item
+    attributes:
+      label: Which icon or skill?
+      description: Its name, glyph code or page address, if it's about a particular one.
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: For something wrong, say which Windows App SDK version you're on.
+    validations:
+      required: true

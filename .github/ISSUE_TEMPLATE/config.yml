@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Submit an app to the directory
+    url: https://winuihub.com/submit/
+    about: New apps go through the submission form, not an issue.
+  - name: Something private, legal or security-related
+    url: https://winuihub.com/about/
+    about: Email support@winuihub.com (details on the About page). Issues here are public.

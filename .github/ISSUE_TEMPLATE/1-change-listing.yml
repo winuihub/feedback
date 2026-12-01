@@ -1,0 +1,50 @@
+name: Change my app's listing
+description: You made an app in the directory and want its page updated.
+title: "[Listing change] "
+labels: ["listing", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for keeping your listing up to date. Issues here are public, so please don't post
+        private details such as personal email addresses.
+
+        Before a listing changes, the editor checks that the request comes from the app's
+        developer. The quickest way: your GitHub profile links to the publisher's website, or the
+        app's support page links to this issue. If neither works, we'll ask you to confirm from the
+        support contact shown on the app's page.
+  - type: input
+    id: app
+    attributes:
+      label: App page
+      description: The app's page on WinUI Hub.
+      placeholder: https://winuihub.com/apps/your-app/
+    validations:
+      required: true
+  - type: checkboxes
+    id: what
+    attributes:
+      label: What should change?
+      options:
+        - label: Name, summary, description or features
+        - label: Icon
+        - label: Screenshots or captions
+        - label: Links (Store, website, privacy policy, source code)
+        - label: Category or price
+        - label: Publisher name or contact
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: |
+        The new text or links, and anything else we should know. To replace the icon or
+        screenshots, attach them here (drag them into this box).
+    validations:
+      required: true
+  - type: checkboxes
+    id: developer
+    attributes:
+      label: Confirmation
+      options:
+        - label: I made this app, or I'm allowed to ask for changes to its listing.
+          required: true

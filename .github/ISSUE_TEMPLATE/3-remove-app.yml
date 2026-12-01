@@ -1,0 +1,31 @@
+name: Remove my app
+description: You made an app in the directory and want it taken off.
+title: "[Remove] "
+labels: ["removal", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We'll take the listing down once we've checked the request comes from the app's
+        developer (see "Change my app's listing" for how we check). For a legal matter, or
+        anything you'd rather not post in public, email support@winuihub.com instead.
+  - type: input
+    id: app
+    attributes:
+      label: App page
+      description: The app's page on WinUI Hub.
+      placeholder: https://winuihub.com/apps/your-app/
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason
+      description: Optional. If something about the listing is the problem, we may be able to fix it instead.
+  - type: checkboxes
+    id: developer
+    attributes:
+      label: Confirmation
+      options:
+        - label: I made this app, or I'm allowed to ask for its listing to be removed.
+          required: true

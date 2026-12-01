@@ -1,0 +1,29 @@
+name: Question about my submission
+description: You sent an app through winuihub.com/submit and have a question about it.
+title: "[Submission] "
+labels: ["submission", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Every submission is reviewed by hand, and we email the address you gave if anything needs
+        changing. Don't post that email address here: the app's name and when you sent it are
+        enough for us to find it.
+  - type: input
+    id: app-name
+    attributes:
+      label: App name
+      description: As you entered it on the form.
+    validations:
+      required: true
+  - type: input
+    id: sent
+    attributes:
+      label: When did you send it?
+      placeholder: For example, 1 December 2026
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
